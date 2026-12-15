@@ -11,7 +11,7 @@ You can use this action to share the URL of the preview environment on a PR.
 
 You can use this action to enable your CI/CD workflow in [Okteto Cloud](https://cloud.okteto.com).
 
-[This document](https://okteto.com/docs/tutorials/getting-started-with-pipelines/index.html) has more information on this workflow.
+[This document](https://www.okteto.com/docs/get-started/quickstart/) has more information on this workflow.
 
 ## Inputs
 
